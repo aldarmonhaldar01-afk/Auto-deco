@@ -1,0 +1,14 @@
+{
+	"geode": "5.0.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "custom.auto-deco-menu",
+	"name": "Auto Deco Menu",
+	"version": "v1.0.0",
+	"developer": "CustomCreator",
+	"description": "Editor-only Auto Deco menu with Hell, Cyber Neon, Glacier Ice, and Solar Gold themes."
+}
